@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "365-Day Calendar",
+  "version": "2.0.0",
+  "description": "A 365-day progress calendar new-tab page with to-do list, Pomodoro timer, weather, notes, daily quote, background slideshow, Spotify mini-player, video player and more.",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.open-meteo.com/*",
+    "https://geocoding-api.open-meteo.com/*"
+  ]
+}
